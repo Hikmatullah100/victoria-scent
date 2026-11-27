@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Victoria Scent Customer Support</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav"><a class="logo" href="index.html">VICTORIA SCENT<small>THE ART OF
+                    FRAGRANCE</small></a>
+            <nav class="nav-links"><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a
+                    href="hot-products.html">Hot Products</a><a href="contact.html">Contact</a><a
+                    href="booking.html">Booking Order</a><a class="active" href="support.html">Customer Support</a>
+            </nav>
+            <div class="nav-actions"><button class="icon-btn" onclick="openCart()">🛒<span
+                        class="cart-count">0</span></button><button class="menu-btn">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">Victoria Scent Support</div>
+                <h1>We're Here Whenever You Need Us.</h1>
+                <p>Get help with fragrance selection, orders, delivery, damaged packages and gift requests.</p>
+                <div style="margin-top:25px"><a class="gold-btn" data-whatsapp target="_blank" href="#">WhatsApp
+                        Support</a> <a class="ghost-btn" data-phone href="#">Call Support</a></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="eyebrow">WhatsApp</div>
+                        <h3>Support Number</h3>
+                        <p>Replace the configured demo number in <code>js/app.js</code> with your real Victoria Scent
+                            support number.</p><a class="gold-btn" data-whatsapp target="_blank" href="#">Chat Now</a>
+                    </div>
+                    <div class="info-card">
+                        <div class="eyebrow">Email</div>
+                        <h3>Support Email</h3>
+                        <p>Use email for detailed questions, business enquiries and order documentation.</p><a
+                            class="ghost-btn" data-email href="#">Email Support</a>
+                    </div>
+                    <div class="info-card">
+                        <div class="eyebrow">Phone</div>
+                        <h3>Direct Support</h3>
+                        <p>Call during your published business hours.</p><a class="ghost-btn" data-phone href="#">Call
+                            Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">Frequently Asked Questions</div>
+                        <h2>Common Questions</h2>
+                    </div>
+                </div>
+                <div class="faq">
+                    <div class="faq-item"><button class="faq-q">How can I place an order?<span>+</span></button>
+                        <div class="faq-a">Add your products to the cart, open Booking Order, enter your delivery
+                            details and submit the order. You can also contact support through WhatsApp.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">How long does delivery take?<span>+</span></button>
+                        <div class="faq-a">Delivery time depends on destination and your actual shipping policy.
+                            Configure your published delivery estimate before launch.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Can I change or cancel my order?<span>+</span></button>
+                        <div class="faq-a">Contact support as soon as possible. Your final cancellation/change window
+                            should match the real Victoria Scent policy.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">How do I choose the right
+                            perfume?<span>+</span></button>
+                        <div class="faq-a">Tell support your preferred notes, occasion, season and style. We can guide
+                            you toward oud, citrus, musk, amber, vanilla and other profiles.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">What if my package arrives
+                            damaged?<span>+</span></button>
+                        <div class="faq-a">Contact support with your order reference and clear photos of the package and
+                            product. Follow your actual replacement/refund policy.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Can I request gift packaging?<span>+</span></button>
+                        <div class="faq-a">Yes, if gift packaging is available for the selected product. Add it during
+                            checkout or request it through WhatsApp before confirmation.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="logo" href="index.html">VICTORIA SCENT<small>THE ART OF FRAGRANCE</small></a>
+                <p>Premium fragrances crafted for memorable moments.</p>
+            </div>
+            <div>
+                <h4>Navigation</h4><a href="index.html">Home</a><br><a href="gallery.html">Gallery</a><br><a
+                    href="hot-products.html">Hot Products</a>
+            </div>
+            <div>
+                <h4>Customer</h4><a href="booking.html">Booking Order</a><br><a href="support.html">Customer Support</a>
+            </div>
+            <div>
+                <h4>Social</h4>
+                <div class="socials"><a data-social="facebook">f</a><a data-social="instagram">◎</a><a
+                        data-social="tiktok">♪</a><a data-social="twitter">𝕏</a><a data-social="linkedin">in</a></div>
+            </div>
+        </div>
+        <div class="container copyright"><span>© <span id="year"></span> Victoria Scent. All Rights Reserved.</span>
+        </div>
+    </footer>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-head">
+            <h3>Your Cart</h3><button class="icon-btn" onclick="closeCart()">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-foot">
+            <div class="total"><span>Total</span><span id="cartTotal">PKR 0</span></div><button class="gold-btn"
+                style="width:100%" onclick="checkout()">Proceed to Order</button>
+        </div>
+    </aside>
+    <script src="js/app.js"></script>
+    <script src="js/pages.js"></script>
+</body>
+
+</html>

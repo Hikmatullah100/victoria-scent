@@ -1,0 +1,6 @@
+{
+  "name": "Victoria Scent",
+  "description": "Discover premium fragrances, oud, musk, amber, citrus and signature perfume collections from Victoria Scent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
